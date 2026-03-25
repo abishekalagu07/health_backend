@@ -1,0 +1,50 @@
+[
+  {
+    "symptoms": "[\"fever\",\"cough\"]",
+    "ai_disease": null
+  },
+  {
+    "symptoms": "[\"fever\",\"headache\",\"bodyAches\"]",
+    "ai_disease": null
+  },
+  {
+    "symptoms": "[\"fever\",\"headache\"]",
+    "ai_disease": null
+  },
+  {
+    "symptoms": "[\"fever\",\"cough\",\"headache\"]",
+    "ai_disease": null
+  },
+  {
+    "symptoms": "[\"fever\",\"cough\",\"headache\"]",
+    "ai_disease": null
+  },
+  {
+    "symptoms": "[\"fever\",\"cough\",\"headache\",\"soreThroat\"]",
+    "ai_disease": null
+  },
+  {
+    "symptoms": "[\"fever\",\"headache\",\"cough\",\"soreThroat\"]",
+    "ai_disease": null
+  },
+  {
+    "symptoms": "high fever, headache, body aches",
+    "ai_disease": null
+  },
+  {
+    "symptoms": "high fever, headache, body aches",
+    "ai_disease": "Irritable bowel syndrome"
+  },
+  {
+    "symptoms": "vomiting, diarrhea, stomach pain",
+    "ai_disease": "GERD"
+  },
+  {
+    "symptoms": "[\"fever\",\"headache\",\"soreThroat\",\"bodyAches\"]",
+    "ai_disease": "Pneumonia"
+  },
+  {
+    "symptoms": "[\"fever\",\"cough\",\"fatigue\",\"lossOfTaste\"]",
+    "ai_disease": "Osteoarthritis"
+  }
+]
